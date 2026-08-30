@@ -1,0 +1,17 @@
+lobby-spawn:
+  world: world
+  x: 0.485
+  y: 80.0
+  z: 0.506
+  yaw: 90.0
+  pitch: 0.0
+bedwar-lobby-spawn:
+  world: Bedwar_lobby
+  x: -1.481
+  y: 112.0
+  z: 8.661
+  yaw: 0.0
+  pitch: 0.0
+immortal-worlds:
+  - world
+  - Bedwar_lobby

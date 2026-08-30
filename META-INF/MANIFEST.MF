@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Class-Path: kotlin-reflect-2.4.20-Beta1.jar kotlinx-coroutines-core-jvm-
+ 1.11.0.jar kotlin-stdlib-2.4.20-Beta1.jar XSeries-13.7.1.jar bstats-buk
+ kit-3.2.1.jar core.jar annotations-23.0.0.jar bstats-base-3.2.1.jar jac
+ kson-dataformat-yaml-2.22.0.jar jackson-databind-2.22.0.jar jackson-cor
+ e-2.22.0.jar jackson-module-kotlin-2.22.0.jar exposed-jdbc-1.3.1.jar ex
+ posed-core-1.3.1.jar mysql-connector-j-9.7.0.jar postgresql-42.7.13.jar
+  HikariCP-4.0.3.jar jackson-annotations-2.22.jar snakeyaml-2.5.jar prot
+ obuf-java-4.31.1.jar checker-qual-3.55.1.jar
+Multi-Release: true
+
